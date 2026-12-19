@@ -7,6 +7,36 @@
 
 ---
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+知微 Subtext — 见微知著：从只言片语读懂一个人。整理你对 TA 的了解，和「TA 的模拟」先把重要对话演练一遍，再用真实反馈修正理解。本地优先，只辅助理解与表达。
+
+| | |
+| --- | --- |
+| Primary technology | JavaScript / TypeScript |
+| Default branch | `main` |
+| Local start | `npm install && npm run dev` |
+
+### Repository map
+
+```text
+build/
+CHANGELOG.md
+ci/
+docs/
+electron-builder.yml
+LICENSE
+mobile/
+package-lock.json
+```
+
+### Documentation
+
+Continue with [docs/](docs/), [LICENSE](LICENSE).
+
+---
 ## 这是什么
 
 面对一场重要的对话（道歉、表白、化解冷战、谈薪、摊牌），你有没有想过"如果能先排练一遍就好了"？
